@@ -1,0 +1,7 @@
+{
+  "_comment": "================== CONFIG ==================",
+  "model": "z-ai/glm-4.5-air:free",
+  "base_url": "https://openrouter.ai/api/v1",
+  "site_url": "https://github.com/ALIF101XL/PatriotGPT",
+  "site_name": "PatriotGPT"
+}
